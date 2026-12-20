@@ -1,0 +1,8 @@
+levels:
+  - id: L0
+    repos:
+    - javaparser-mvel
+    - mvel
+    - mvel-lsp
+    slices: 4
+

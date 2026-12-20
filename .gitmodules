@@ -1,0 +1,9 @@
+[submodule "javaparser-mvel"]
+	path = javaparser-mvel
+	url = https://github.com/mvel/javaparser-mvel.git
+[submodule "mvel"]
+	path = mvel
+	url = https://github.com/mvel/mvel.git
+[submodule "mvel-lsp"]
+	path = mvel-lsp
+	url = https://github.com/mvel/mvel-lsp.git

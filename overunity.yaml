@@ -1,0 +1,11 @@
+org: mvel
+build:
+  provider: maven
+  java-version: '17'
+  artifact-group: org/mvel
+
+pipeline: docs/pipeline.yaml
+
+dashboard:
+  backend: github-pages
+  repo: mvel/mvel-all
