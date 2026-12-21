@@ -1,8 +1,14 @@
 levels:
   - id: L0
-    repos:
-    - javaparser-mvel
-    - mvel
-    - mvel-lsp
-    slices: 4
+    stacks:
+      - [javaparser-mvel]
 
+  - id: L1
+    depends-on: [L0]
+    stacks:
+      - [mvel]
+
+  - id: L2
+    depends-on: [L1]
+    stacks:
+      - [mvel-lsp]
