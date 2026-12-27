@@ -3,6 +3,8 @@ build:
   provider: maven
   java-version: '17'
   artifact-group: org/mvel
+  # test each repo as soon as it is compiled; the default is to skip the tests
+  test-timing: per-level
   pre-build-commands:
     - bash .github/permuplate-login.sh
 
