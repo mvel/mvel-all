@@ -3,6 +3,8 @@ build:
   provider: maven
   java-version: '17'
   artifact-group: org/mvel
+  pre-build-commands:
+    - bash .github/permuplate-login.sh
 
 pipeline: docs/pipeline.yaml
 
