@@ -1,0 +1,6 @@
+.mvn/maven.config
+.mvn/slot-settings.xml
+.worktrees
+.worktrees/
+.claude
+.claude/
